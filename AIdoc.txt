@@ -1,0 +1,139 @@
+Použil som ChatGPT verzia GPT-5.2 od OpenAI na vybratie témy a navrhnutie programovej štruktúry.
+
+
+
+##########################################################
+daj mi navrhy na semestralnu pracu v pythone
+
+__________________________________________________
+
+Tu je výber návrhov na semestrálnu prácu v Pythone, rozdelených podľa náročnosti:
+
+🟢 Jednoduché projekty
+
+Správca úloh (To-Do List)
+
+Pridávanie, mazanie, úprava úloh
+
+Ukladanie do súboru (JSON alebo CSV)
+
+Kalkulačka
+
+Základné operácie + percentá, odmocniny
+
+GUI pomocou tkinter
+
+Generátor hesiel
+
+Nastaviteľná dĺžka a typ znakov
+
+Kontrola sily hesla
+
+Mini hra (Hádaj číslo)
+
+Náhodné číslo, nápovedy „viac/menej“
+
+Počítanie pokusov
+
+🟡 Stredne náročné projekty
+
+Osobný finančný manažér
+
+Evidencia príjmov a výdavkov
+
+Grafy pomocou matplotlib
+
+Chat aplikácia
+
+Jednoduchý chat cez sockets (klient-server)
+
+Správca knižnice
+
+Evidencia kníh, autorov, výpožičiek
+
+Použitie SQLite databázy
+
+Quiz aplikácia
+
+Otázky z databázy alebo súboru
+
+Časový limit na odpoveď
+
+#################################################################################
+
+Vytvor mi strukturu projektu na spravcu osobnych financiu, ktory ma GUI
+
+________________________________________________________________________________
+
+Výborne 👍 GUI verzia Správcu osobných financií je veľmi dobrá voľba pre 2. ročník bakalára – je prehľadná, praktická a hodnotitelia ju zvyčajne hodnotia lepšie než čisto konzolové riešenia.
+
+Nižšie máš jasný návrh GUI aplikácie + architektúru projektu, presne v rozsahu semestrálnej práce.
+
+🖥️ Technológie
+
+Python 3
+
+tkinter – grafické rozhranie (súčasť Pythonu)
+
+SQLite (sqlite3) – databáza
+
+matplotlib – grafy výdavkov
+
+📁 Štruktúra projektu
+finance_manager/
+│
+├── main.py              # spustenie aplikácie
+├── database.py          # práca s SQLite
+├── gui.py               # GUI (okná, tlačidlá)
+├── statistics.py        # grafy a prehľady
+├── finance.db           # SQLite databáza
+└── requirements.txt     # voliteľné
+
+🧱 Funkcionalita aplikácie (čo musíš implementovať)
+1️⃣ Hlavné okno
+
+Tlačidlá:
+
+➕ Pridať záznam
+
+📋 Zobraziť záznamy
+
+📊 Štatistika
+
+❌ Ukončiť
+
+2️⃣ Okno „Pridať záznam“
+
+Vstupné polia:
+
+Typ: Príjem / Výdavok (ComboBox)
+
+Suma (float)
+
+Kategória (ComboBox alebo Entry)
+
+Dátum
+
+Poznámka
+
+➡️ Tlačidlo Uložiť → zápis do SQLite
+
+3️⃣ Okno „Zobraziť záznamy“
+
+Tabuľka (ttk.Treeview)
+
+Možnosť:
+
+filtrovať podľa dátumu
+
+filtrovať podľa kategórie
+
+vymazať záznam
+
+4️⃣ Štatistika
+
+Súčet príjmov a výdavkov
+
+Graf výdavkov podľa kategórií (koláčový graf)
+
+Použitie matplotlib
